@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.5.9 — 2026-12-14
+
+- Ship the standard Apache-2.0 license text so GitHub detects it.
+- Refresh grip to v0.4.4 and the termcolor stack to its license-fix releases.
+
 ## 0.5.8 — 2026-11-20
 
 - Support Lean v4.36.0.
